@@ -28,7 +28,7 @@ export async function createServiceRequest(input: CreateRequestInput, actor: Act
     title: input.title,
     description: input.description,
     priority: input.priority ?? 'medium',
-    status: input.assignedTo ? 'in_progress' : 'pending',
+    status: 'pending',
     createdBy: new Types.ObjectId(actor.id),
     assignedTo: input.assignedTo ? new Types.ObjectId(input.assignedTo) : null,
   });
