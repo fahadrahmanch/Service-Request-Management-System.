@@ -8,12 +8,11 @@ const app = express();
 
 // app.use(cors());
 // app.use(cors({
-//   origin: "https://service-request-management-system-rust.vercel.app",
-//   credentials: true,
-// }));
+
 const allowedOrigins = [
   'https://service-request-management-system-rust.vercel.app',
   'https://service-request-management-git-d85ecd-fahads-projects-b46ae548.vercel.app',
+  
 ];
 
 app.use(
