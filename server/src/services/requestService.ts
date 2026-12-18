@@ -69,7 +69,7 @@ export async function assignServiceRequest(requestId: string, input: AssignReque
     requestId,
     {
       assignedTo: new Types.ObjectId(input.assignedTo),
-      status: 'in_progress',
+      status: 'pending',
     },
     { new: true }
   ).populate([
